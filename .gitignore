@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 打包產物
+/build/
+/dist/
+
+# 使用者的成品與設定
+/output/
+/settings.json

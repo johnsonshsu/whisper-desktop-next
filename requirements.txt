@@ -1,0 +1,14 @@
+# Python 3.12（onnxruntime 尚未支援 3.15）
+faster-whisper==1.2.1
+ctranslate2==4.9.5
+# av 19 移除了 faster-whisper 1.2.1 使用的 metadata_errors 參數
+av>=18.1,<19
+huggingface-hub==2.9.0
+numpy==2.6.0
+onnxruntime==1.32.0
+PySide6-Essentials==6.12.1
+sounddevice==0.5.6
+# CUDA 執行所需的 cuBLAS；沒有 NVIDIA GPU 的電腦可以移除這一行
+nvidia-cublas-cu12==12.8.5.5
+# 測試用
+pytest==9.2.0
